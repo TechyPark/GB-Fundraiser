@@ -1,0 +1,8 @@
+{
+  "name": "GUCSU Relief Fund",
+  "description": "Disaster fundraiser platform for Gono University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

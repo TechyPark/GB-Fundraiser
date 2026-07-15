@@ -1,0 +1,31 @@
+{
+  "entities": {
+    "Campaign": {
+      "title": "Campaign",
+      "description": "Stores fundraising campaigns.",
+      "type": "object",
+      "properties": {
+        "creatorId": { "type": "string", "description": "The UID of the user who created the campaign" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "goalAmount": { "type": "number" },
+        "raisedAmount": { "type": "number" },
+        "donorCount": { "type": "number" },
+        "deadline": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "videoUrl": { "type": "string" },
+        "contactInfo": { "type": "object" },
+        "paymentInfo": { "type": "object" },
+        "createdAt": { "type": "string" },
+        "status": { "type": "string", "enum": ["active", "completed", "cancelled"] }
+      },
+      "required": ["creatorId", "title", "description", "goalAmount", "createdAt", "status"]
+    }
+  },
+  "firestore": {
+    "/campaigns/{campaignId}": {
+      "schema": { "$ref": "#/entities/Campaign" },
+      "description": "Fundraising campaigns"
+    }
+  }
+}
